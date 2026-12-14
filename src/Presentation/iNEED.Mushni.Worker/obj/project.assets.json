@@ -204,6 +204,22 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "Microsoft.Extensions.DependencyModel/10.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Microsoft.Extensions.DependencyModel.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyModel.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net8.0/_._": {}
+        }
+      },
       "Microsoft.Extensions.Diagnostics/10.0.16": {
         "type": "package",
         "dependencies": {
@@ -579,6 +595,89 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
+      "Serilog/4.4.2": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/Serilog.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Serilog.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/Serilog.targets": {}
+        }
+      },
+      "Serilog.Extensions.Logging/10.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.Logging": "10.0.0",
+          "Serilog": "4.2.0"
+        },
+        "compile": {
+          "lib/net10.0/Serilog.Extensions.Logging.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Serilog.Extensions.Logging.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Serilog.Settings.Configuration/10.0.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "10.0.0",
+          "Microsoft.Extensions.DependencyModel": "10.0.0",
+          "Serilog": "4.3.0"
+        },
+        "compile": {
+          "lib/net10.0/Serilog.Settings.Configuration.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Serilog.Settings.Configuration.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Serilog.Sinks.Console/6.1.2": {
+        "type": "package",
+        "dependencies": {
+          "Serilog": "4.4.2"
+        },
+        "compile": {
+          "lib/net10.0/Serilog.Sinks.Console.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Serilog.Sinks.Console.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "Serilog.Sinks.File/8.0.0": {
+        "type": "package",
+        "dependencies": {
+          "Serilog": "4.4.2"
+        },
+        "compile": {
+          "lib/net10.0/Serilog.Sinks.File.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/Serilog.Sinks.File.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "System.Diagnostics.EventLog/10.0.16": {
         "type": "package",
         "compile": {
@@ -603,6 +702,43 @@
             "assetType": "runtime",
             "rid": "win"
           }
+        }
+      },
+      "iNEED.Mushni.ApplicationService/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "iNEED.Mushni.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/iNEED.Mushni.ApplicationService.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/iNEED.Mushni.ApplicationService.dll": {}
+        }
+      },
+      "iNEED.Mushni.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/iNEED.Mushni.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/iNEED.Mushni.Domain.dll": {}
+        }
+      },
+      "iNEED.Mushni.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "10.0.0",
+          "iNEED.Mushni.ApplicationService": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/iNEED.Mushni.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/iNEED.Mushni.Infrastructure.dll": {}
         }
       }
     }
@@ -916,6 +1052,35 @@
         "lib/netstandard2.1/Microsoft.Extensions.DependencyInjection.Abstractions.xml",
         "microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512",
         "microsoft.extensions.dependencyinjection.abstractions.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Extensions.DependencyModel/10.0.0": {
+      "sha512": "RFYJR7APio/BiqdQunRq6DB+nDB6nc2qhHr77mlvZ0q0BT8PubMXN7XicmfzCbrDE/dzhBnUKBRXLTcqUiZDGg==",
+      "type": "package",
+      "path": "microsoft.extensions.dependencymodel/10.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net461/Microsoft.Extensions.DependencyModel.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/net8.0/_._",
+        "buildTransitive/netcoreapp2.0/Microsoft.Extensions.DependencyModel.targets",
+        "lib/net10.0/Microsoft.Extensions.DependencyModel.dll",
+        "lib/net10.0/Microsoft.Extensions.DependencyModel.xml",
+        "lib/net462/Microsoft.Extensions.DependencyModel.dll",
+        "lib/net462/Microsoft.Extensions.DependencyModel.xml",
+        "lib/net8.0/Microsoft.Extensions.DependencyModel.dll",
+        "lib/net8.0/Microsoft.Extensions.DependencyModel.xml",
+        "lib/net9.0/Microsoft.Extensions.DependencyModel.dll",
+        "lib/net9.0/Microsoft.Extensions.DependencyModel.xml",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyModel.dll",
+        "lib/netstandard2.0/Microsoft.Extensions.DependencyModel.xml",
+        "microsoft.extensions.dependencymodel.10.0.0.nupkg.sha512",
+        "microsoft.extensions.dependencymodel.nuspec",
         "useSharedDesignerContext.txt"
       ]
     },
@@ -1473,6 +1638,137 @@
         "useSharedDesignerContext.txt"
       ]
     },
+    "Serilog/4.4.2": {
+      "sha512": "EHiwlKBDv4JwehMjA9PAFyWVLAuWaxQIwj22mDsBuNC4CQlSWNld7G4b/zI945Im/sgcW+IcBzljCGg8D9kkng==",
+      "type": "package",
+      "path": "serilog/4.4.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "build/Serilog.targets",
+        "buildTransitive/Serilog.targets",
+        "icon.png",
+        "lib/net10.0/Serilog.dll",
+        "lib/net10.0/Serilog.xml",
+        "lib/net462/Serilog.dll",
+        "lib/net462/Serilog.xml",
+        "lib/net471/Serilog.dll",
+        "lib/net471/Serilog.xml",
+        "lib/net6.0/Serilog.dll",
+        "lib/net6.0/Serilog.xml",
+        "lib/net8.0/Serilog.dll",
+        "lib/net8.0/Serilog.xml",
+        "lib/net9.0/Serilog.dll",
+        "lib/net9.0/Serilog.xml",
+        "lib/netstandard2.0/Serilog.dll",
+        "lib/netstandard2.0/Serilog.xml",
+        "serilog.4.4.2.nupkg.sha512",
+        "serilog.nuspec"
+      ]
+    },
+    "Serilog.Extensions.Logging/10.0.0": {
+      "sha512": "vx0kABKl2dWbBhhqAfTOk53/i8aV/5VaT3a6il9gn72Wqs2pM7EK2OB6No6xdqK2IaY6Zf9gdjLuK9BVa2rT+Q==",
+      "type": "package",
+      "path": "serilog.extensions.logging/10.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "lib/net10.0/Serilog.Extensions.Logging.dll",
+        "lib/net10.0/Serilog.Extensions.Logging.xml",
+        "lib/net462/Serilog.Extensions.Logging.dll",
+        "lib/net462/Serilog.Extensions.Logging.xml",
+        "lib/net8.0/Serilog.Extensions.Logging.dll",
+        "lib/net8.0/Serilog.Extensions.Logging.xml",
+        "lib/net9.0/Serilog.Extensions.Logging.dll",
+        "lib/net9.0/Serilog.Extensions.Logging.xml",
+        "lib/netstandard2.0/Serilog.Extensions.Logging.dll",
+        "lib/netstandard2.0/Serilog.Extensions.Logging.xml",
+        "lib/netstandard2.1/Serilog.Extensions.Logging.dll",
+        "lib/netstandard2.1/Serilog.Extensions.Logging.xml",
+        "serilog-extension-nuget.png",
+        "serilog.extensions.logging.10.0.0.nupkg.sha512",
+        "serilog.extensions.logging.nuspec"
+      ]
+    },
+    "Serilog.Settings.Configuration/10.0.1": {
+      "sha512": "ayFE7h66mqMqzwfPrzDCMbWU27FdNC2bkCG+jnkeHFZTBRh+yWdr4aa/2WuX7c8RmqxGPMW2UqoJ3fw9hK3QhA==",
+      "type": "package",
+      "path": "serilog.settings.configuration/10.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net10.0/Serilog.Settings.Configuration.dll",
+        "lib/net10.0/Serilog.Settings.Configuration.xml",
+        "lib/net462/Serilog.Settings.Configuration.dll",
+        "lib/net462/Serilog.Settings.Configuration.xml",
+        "lib/net8.0/Serilog.Settings.Configuration.dll",
+        "lib/net8.0/Serilog.Settings.Configuration.xml",
+        "lib/net9.0/Serilog.Settings.Configuration.dll",
+        "lib/net9.0/Serilog.Settings.Configuration.xml",
+        "lib/netstandard2.0/Serilog.Settings.Configuration.dll",
+        "lib/netstandard2.0/Serilog.Settings.Configuration.xml",
+        "serilog.settings.configuration.10.0.1.nupkg.sha512",
+        "serilog.settings.configuration.nuspec"
+      ]
+    },
+    "Serilog.Sinks.Console/6.1.2": {
+      "sha512": "+TfoBGhzjA8nfC2zvhOC44RuHPHjqNzSQcmlamH0G12T5gu0uRjg3xqwbD4BbYwMkXisK89IVowBnj4R++klwQ==",
+      "type": "package",
+      "path": "serilog.sinks.console/6.1.2",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net10.0/Serilog.Sinks.Console.dll",
+        "lib/net10.0/Serilog.Sinks.Console.xml",
+        "lib/net462/Serilog.Sinks.Console.dll",
+        "lib/net462/Serilog.Sinks.Console.xml",
+        "lib/net471/Serilog.Sinks.Console.dll",
+        "lib/net471/Serilog.Sinks.Console.xml",
+        "lib/net6.0/Serilog.Sinks.Console.dll",
+        "lib/net6.0/Serilog.Sinks.Console.xml",
+        "lib/net8.0/Serilog.Sinks.Console.dll",
+        "lib/net8.0/Serilog.Sinks.Console.xml",
+        "lib/net9.0/Serilog.Sinks.Console.dll",
+        "lib/net9.0/Serilog.Sinks.Console.xml",
+        "lib/netstandard2.0/Serilog.Sinks.Console.dll",
+        "lib/netstandard2.0/Serilog.Sinks.Console.xml",
+        "serilog.sinks.console.6.1.2.nupkg.sha512",
+        "serilog.sinks.console.nuspec"
+      ]
+    },
+    "Serilog.Sinks.File/8.0.0": {
+      "sha512": "qqLAP6BHLoOLsrwC/zsAFu/D60EyCUNyeYKtXkfF1nP6wVcJIlWRrE8hSZhpjeRrHgpL53lB+BSd1iKgITJ6AA==",
+      "type": "package",
+      "path": "serilog.sinks.file/8.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "icon.png",
+        "lib/net10.0/Serilog.Sinks.File.dll",
+        "lib/net10.0/Serilog.Sinks.File.xml",
+        "lib/net462/Serilog.Sinks.File.dll",
+        "lib/net462/Serilog.Sinks.File.xml",
+        "lib/net471/Serilog.Sinks.File.dll",
+        "lib/net471/Serilog.Sinks.File.xml",
+        "lib/net6.0/Serilog.Sinks.File.dll",
+        "lib/net6.0/Serilog.Sinks.File.xml",
+        "lib/net8.0/Serilog.Sinks.File.dll",
+        "lib/net8.0/Serilog.Sinks.File.xml",
+        "lib/net9.0/Serilog.Sinks.File.dll",
+        "lib/net9.0/Serilog.Sinks.File.xml",
+        "lib/netstandard2.0/Serilog.Sinks.File.dll",
+        "lib/netstandard2.0/Serilog.Sinks.File.xml",
+        "serilog.sinks.file.8.0.0.nupkg.sha512",
+        "serilog.sinks.file.nuspec"
+      ]
+    },
     "System.Diagnostics.EventLog/10.0.16": {
       "sha512": "GXiV+e8OfUV0IKyZc103jnnL4UR3t8c1iTopRLO5/vrtI7SvtsdLhLwz94GU7fDT1Z+t9slpfqmj8PDunjUTeA==",
       "type": "package",
@@ -1510,11 +1806,32 @@
         "system.diagnostics.eventlog.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "iNEED.Mushni.ApplicationService/1.0.0": {
+      "type": "project",
+      "path": "../../Core/iNEED.Mushni.ApplicationService/iNEED.Mushni.ApplicationService.csproj",
+      "msbuildProject": "../../Core/iNEED.Mushni.ApplicationService/iNEED.Mushni.ApplicationService.csproj"
+    },
+    "iNEED.Mushni.Domain/1.0.0": {
+      "type": "project",
+      "path": "../../Core/iNEED.Mushni.Domain/iNEED.Mushni.Domain.csproj",
+      "msbuildProject": "../../Core/iNEED.Mushni.Domain/iNEED.Mushni.Domain.csproj"
+    },
+    "iNEED.Mushni.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../../Core/iNEED.Mushni.Infrastructure/iNEED.Mushni.Infrastructure.csproj",
+      "msbuildProject": "../../Core/iNEED.Mushni.Infrastructure/iNEED.Mushni.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
-      "Microsoft.Extensions.Hosting >= 10.0.*"
+      "Microsoft.Extensions.DependencyInjection >= 10.0.*",
+      "Microsoft.Extensions.Hosting >= 10.0.*",
+      "Serilog.Extensions.Logging >= 10.0.*",
+      "Serilog.Settings.Configuration >= 10.0.*",
+      "Serilog.Sinks.Console >= 6.1.*",
+      "Serilog.Sinks.File >= 8.0.*",
+      "iNEED.Mushni.Infrastructure >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -1545,7 +1862,11 @@
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/home/davitrekho/Projects/iNEED.Mushni/src/Core/iNEED.Mushni.Infrastructure/iNEED.Mushni.Infrastructure.csproj": {
+              "projectPath": "/home/davitrekho/Projects/iNEED.Mushni/src/Core/iNEED.Mushni.Infrastructure/iNEED.Mushni.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -1565,14 +1886,45 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": {
+            "target": "Package",
+            "version": "[10.0.*, )",
+            "versionCentrallyManaged": true
+          },
           "Microsoft.Extensions.Hosting": {
             "target": "Package",
             "version": "[10.0.*, )",
             "versionCentrallyManaged": true
+          },
+          "Serilog.Extensions.Logging": {
+            "target": "Package",
+            "version": "[10.0.*, )",
+            "versionCentrallyManaged": true
+          },
+          "Serilog.Settings.Configuration": {
+            "target": "Package",
+            "version": "[10.0.*, )",
+            "versionCentrallyManaged": true
+          },
+          "Serilog.Sinks.Console": {
+            "target": "Package",
+            "version": "[6.1.*, )",
+            "versionCentrallyManaged": true
+          },
+          "Serilog.Sinks.File": {
+            "target": "Package",
+            "version": "[8.0.*, )",
+            "versionCentrallyManaged": true
           }
         },
         "centralPackageVersions": {
-          "Microsoft.Extensions.Hosting": "10.0.*"
+          "Microsoft.Extensions.DependencyInjection": "10.0.*",
+          "Microsoft.Extensions.Hosting": "10.0.*",
+          "Serilog": "4.4.*",
+          "Serilog.Extensions.Logging": "10.0.*",
+          "Serilog.Settings.Configuration": "10.0.*",
+          "Serilog.Sinks.Console": "6.1.*",
+          "Serilog.Sinks.File": "8.0.*"
         },
         "imports": [
           "net461",
@@ -1865,6 +2217,14 @@
           "System.Xml.XPath": "(,4.3.32767]",
           "System.Xml.XPath.XDocument": "(,5.0.32767]"
         }
+      }
+    }
+  },
+  "centralTransitiveDependencyGroups": {
+    "net10.0": {
+      "Serilog": {
+        "include": "Runtime, Compile, Native, BuildTransitive",
+        "version": "[4.4.*, )"
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "leq21osAWEY=",
+  "dgSpecHash": "E2zH5DiARgk=",
   "success": true,
   "projectFilePath": "/home/davitrekho/Projects/iNEED.Mushni/src/Presentation/iNEED.Mushni.Worker/iNEED.Mushni.Worker.csproj",
   "expectedPackageFiles": [
@@ -14,6 +14,7 @@
     "/home/davitrekho/.nuget/packages/microsoft.extensions.configuration.usersecrets/10.0.16/microsoft.extensions.configuration.usersecrets.10.0.16.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.16/microsoft.extensions.dependencyinjection.10.0.16.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.16/microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512",
+    "/home/davitrekho/.nuget/packages/microsoft.extensions.dependencymodel/10.0.0/microsoft.extensions.dependencymodel.10.0.0.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.diagnostics/10.0.16/microsoft.extensions.diagnostics.10.0.16.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.diagnostics.abstractions/10.0.16/microsoft.extensions.diagnostics.abstractions.10.0.16.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.fileproviders.abstractions/10.0.16/microsoft.extensions.fileproviders.abstractions.10.0.16.nupkg.sha512",
@@ -31,6 +32,11 @@
     "/home/davitrekho/.nuget/packages/microsoft.extensions.options/10.0.16/microsoft.extensions.options.10.0.16.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.options.configurationextensions/10.0.16/microsoft.extensions.options.configurationextensions.10.0.16.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/microsoft.extensions.primitives/10.0.16/microsoft.extensions.primitives.10.0.16.nupkg.sha512",
+    "/home/davitrekho/.nuget/packages/serilog/4.4.2/serilog.4.4.2.nupkg.sha512",
+    "/home/davitrekho/.nuget/packages/serilog.extensions.logging/10.0.0/serilog.extensions.logging.10.0.0.nupkg.sha512",
+    "/home/davitrekho/.nuget/packages/serilog.settings.configuration/10.0.1/serilog.settings.configuration.10.0.1.nupkg.sha512",
+    "/home/davitrekho/.nuget/packages/serilog.sinks.console/6.1.2/serilog.sinks.console.6.1.2.nupkg.sha512",
+    "/home/davitrekho/.nuget/packages/serilog.sinks.file/8.0.0/serilog.sinks.file.8.0.0.nupkg.sha512",
     "/home/davitrekho/.nuget/packages/system.diagnostics.eventlog/10.0.16/system.diagnostics.eventlog.10.0.16.nupkg.sha512"
   ],
   "logs": []

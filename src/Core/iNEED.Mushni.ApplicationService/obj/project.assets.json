@@ -78,7 +78,13 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "centralPackageVersions": {
-          "Microsoft.Extensions.Hosting": "10.0.*"
+          "Microsoft.Extensions.DependencyInjection": "10.0.*",
+          "Microsoft.Extensions.Hosting": "10.0.*",
+          "Serilog": "4.4.*",
+          "Serilog.Extensions.Logging": "10.0.*",
+          "Serilog.Settings.Configuration": "10.0.*",
+          "Serilog.Sinks.Console": "6.1.*",
+          "Serilog.Sinks.File": "8.0.*"
         },
         "imports": [
           "net461",
